@@ -13,12 +13,12 @@ A responsive React application for a creative agency to present a portfolio of c
 
 ## Project Structure
 
-- `src/App.jsx` — main application shell and state container
-- `src/components/ProjectForm.jsx` — form to submit new projects
-- `src/components/SearchBar.jsx` — live search input
-- `src/components/ProjectList.jsx` — list container for project cards
-- `src/components/ProjectCard.jsx` — individual project card layout
-- `src/App.test.jsx` — test coverage for adding and searching projects
+- `src/App.jsx`: main application shell and state container
+- `src/components/ProjectForm.jsx`: form to submit new projects
+- `src/components/SearchBar.jsx`: live search input
+- `src/components/ProjectList.jsx`: list container for project cards
+- `src/components/ProjectCard.jsx`: individual project card layout
+- `src/App.test.jsx`: test coverage for adding and searching projects
 
 ## Setup
 
